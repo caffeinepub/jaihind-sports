@@ -1,0 +1,21 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system using deep black background and saffron/orange brand accent, imports Barlow Condensed and Barlow fonts for athletic typography.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom brand colors (saffron orange), Barlow font families, brand-specific box shadows, and animation keyframes.",
+  "frontend/src/contexts/CartContext.tsx": "React Context providing client-side cart state management with add, update, remove, clear, and total calculation functions.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including getAllProducts, getProductsByCategory, placeOrder, and getOrder.",
+  "frontend/src/components/Navbar.tsx": "Sticky navigation bar with Jaihind Sports branding, page navigation links, cart icon with item count badge, and mobile hamburger menu.",
+  "frontend/src/components/CartDrawer.tsx": "Slide-out cart drawer using Sheet component showing cart items with quantity controls, remove buttons, subtotal, and checkout CTA.",
+  "frontend/src/components/Hero.tsx": "Full-width hero section with hero banner image, brand headline, tagline, CTA buttons, and feature badges strip.",
+  "frontend/src/components/FeaturedProducts.tsx": "Featured products section fetching from backend and displaying first 4 products in a responsive grid with a view-all link.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card showing category image, name, description, price, category badge, and Add to Cart button with hover effects.",
+  "frontend/src/components/CategoryFilter.tsx": "Category filter buttons for All, Jerseys, Shoes, Track Suits, and Accessories with active state highlighting in brand orange.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand logo, tagline, quick links, contact info (updated email to jaihindsports01@gmail.com and phone +91 79044 55924), social media icons, copyright, and caffeine.ai attribution.",
+  "frontend/src/components/OrderSummary.tsx": "Checkout order summary showing cart items with images, quantities, subtotal, shipping calculation, and total price.",
+  "frontend/src/components/CheckoutForm.tsx": "Validated checkout form with name, email, and address fields, inline error messages, and loading state during submission.",
+  "frontend/src/pages/Home.tsx": "Homepage composing Hero, stats grid, FeaturedProducts, and a CTA banner section.",
+  "frontend/src/pages/Products.tsx": "Full product listing page with category filtering, responsive grid of ProductCards, loading/error states, and toast notifications.",
+  "frontend/src/pages/Checkout.tsx": "Checkout page combining OrderSummary and CheckoutForm, handles order submission to backend and navigates to confirmation on success.",
+  "frontend/src/pages/OrderConfirmation.tsx": "Order confirmation page displaying success message, order ID, next steps, and navigation buttons back to shopping.",
+  "frontend/src/pages/About.tsx": "About page with brand story, mission/values grid, and a CTA to shop.",
+  "frontend/src/App.tsx": "Root app component with CartProvider, page-based navigation state machine, shared Navbar/Footer layout, and global toast notifications."
+}

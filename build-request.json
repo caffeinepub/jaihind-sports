@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Update contact email in footer to jaihindsports01@gmail.com",
+  "projectName": "Jaihind Sports",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the contact email address displayed in the site footer (frontend/src/components/Footer.tsx) to jaihindsports01@gmail.com.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "change the contact mail id as jaihindsports01@gmail.com"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The footer displays the email address jaihindsports01@gmail.com in the contact section.",
+        "No other footer content is altered.",
+        "The email appears on all pages that include the Footer component."
+      ]
+    }
+  ],
+  "constraints": [
+    "Only update the email address in the footer; do not change any other footer content."
+  ],
+  "nonGoals": [
+    "Adding a mailto link or any new interactivity to the email field.",
+    "Changing the phone number or any other contact details.",
+    "Modifying any backend logic."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

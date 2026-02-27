@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "E-commerce website for a sportswear brand called 'Jaihind Sports'. The site will showcase and sell sportswear products.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-visually-bold-and-energetic-visual-theme-for-the-entire-site-use-a-deep-black-and-vibrant-saffron-orange-ff6b00-color-palette-with-strong-athletic-typography-e-g-wide-sans-serif-headings-apply-this-consistently-across-all-pages-navbar-buttons-cards-footer-and-backgrounds",
+      "title": "Create a visually bold and energetic visual theme for the entire site: use a deep black and vibrant saffron/orange (#FF6B00) color palette with strong, athletic typography (e.g., wide sans-serif headings). Apply this consistently across all pages — navbar, buttons, cards, footer, and backgrounds.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-homepage-featuring-the-jaihind-sports-brand-name-as-a-prominent-hero-section-with-a-tagline-a-call-to-action-button-to-browse-products-and-a-featured-products-section-include-a-sticky-navbar-with-the-brand-logo-name-and-links-to-products-cart-and-about",
+      "title": "Build a homepage featuring the 'Jaihind Sports' brand name as a prominent hero section with a tagline, a call-to-action button to browse products, and a featured products section. Include a sticky navbar with the brand logo/name and links to Products, Cart, and About.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-product-listing-browsing-page-that-fetches-all-products-from-the-backend-and-displays-them-in-a-responsive-grid-of-product-cards-each-card-shows-the-product-image-name-category-badge-price-and-an-add-to-cart-button-include-category-filter-tabs-at-the-top-to-filter-by-category",
+      "title": "Build a product listing/browsing page that fetches all products from the backend and displays them in a responsive grid of product cards. Each card shows the product image, name, category badge, price, and an 'Add to Cart' button. Include category filter tabs at the top to filter by category.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-shopping-cart-stored-in-react-state-client-side-users-can-add-products-to-the-cart-view-cart-items-in-a-slide-out-drawer-or-dedicated-cart-page-adjust-quantities-remove-items-and-see-the-running-total-price-the-cart-icon-in-the-navbar-should-show-the-current-item-count-as-a-badge",
+      "title": "Implement a shopping cart stored in React state (client-side). Users can add products to the cart, view cart items in a slide-out drawer or dedicated cart page, adjust quantities, remove items, and see the running total price. The cart icon in the navbar should show the current item count as a badge.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-checkout-page-that-displays-an-order-summary-items-quantities-subtotal-total-and-a-simple-order-form-name-email-address-fields-on-form-submission-store-the-order-in-the-backend-with-a-unique-order-id-timestamp-customer-info-and-list-of-items-show-a-confirmation-screen-with-the-order-id-after-successful-placement",
+      "title": "Create a checkout page that displays an order summary (items, quantities, subtotal, total) and a simple order form (name, email, address fields). On form submission, store the order in the backend with a unique order ID, timestamp, customer info, and list of items. Show a confirmation screen with the order ID after successful placement.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-to-every-page-with-the-jaihind-sports-brand-name-a-short-tagline-and-placeholder-links-for-contact-about-and-social-media",
+      "title": "Add a footer to every page with the 'Jaihind Sports' brand name, a short tagline, and placeholder links for Contact, About, and Social Media.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-phone-number-displayed-in-the-site-footer-frontend-src-components-footer-tsx-to-7904455924",
+      "title": "Update the contact phone number displayed in the site footer (frontend/src/components/Footer.tsx) to 7904455924.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-email-address-displayed-in-the-site-footer-frontend-src-components-footer-tsx-to-jaihindsports01-gmail-com",
+      "title": "Update the contact email address displayed in the site footer (frontend/src/components/Footer.tsx) to jaihindsports01@gmail.com.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Sportswear product listing and browsing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Shopping cart and checkout flow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Brand homepage with Jaihind Sports branding",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Define a backend data model for sportswear products. Each product must have: id, name, category (e.g., jerseys, shoes, track suits, accessories), price, description, imageUrl, and stockCount. Pre-populate the canister with at least 12 sample sportswear products across multiple categories.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Change the contact email address to jaihindsports01@gmail.com in the site footer",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Jaihind Sports",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
